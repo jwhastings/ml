@@ -9,6 +9,8 @@ dependencies = [
     "marimo>=0.23.10",
     "polars>=1.41.2",
     "scikit-learn>=1.9.0",
+    "vegafusion>=2.0.3",
+    "vl-convert-python>=1.9.0.post1",
 ]
 
 [dependency-groups]
