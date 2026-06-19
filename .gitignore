@@ -16,4 +16,5 @@ wheels/
 __marimo__/
 
 # Other
+datasets/
 *.pdf
